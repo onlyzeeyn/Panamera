@@ -93,3 +93,126 @@ header{
 .navbar a:hover::after{
     width: 100%;
 }
+
+/* Hero */
+
+.hero{
+    height: calc(100vh - 145px);
+    width: 100%;
+    background-image: url(images/Hero-picture.png);
+    background-size: cover;
+    padding: 100px 80px ;
+    background-color: #3a2226;
+    background-image:
+        linear-gradient(90deg, rgba(38, 19, 22, 0.87), rgba(38, 19, 22, 0.72) 34%, rgba(38, 19, 22, 0.12) 65%, transparent),
+        url("images/Hero-picture.png");
+    background-position-x: center;
+    color: var(--ivory);
+    position: relative;
+}
+
+.hero-content{
+    max-width: 540px;
+}
+
+.eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+    color: #f7d5cb;
+    font-family: var(--sans);
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.19em;
+    text-transform: uppercase;
+}
+
+.eyebrow::before{
+    content: "";
+    height: 2px;
+    width: 30px;
+    background-color: #f7d5cb;
+}
+
+.hero-title{
+    font-family: var(--serif);
+    margin: 24px 0 0;
+    font-size: 100px;
+}
+
+.hero-title em{
+    color: #f7d5cb;
+}
+
+.hero-text{
+    max-width: 365px;
+    margin: 15px 0 0;
+    font-family: var(--sans);
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+.primary-button{
+    display: inline-flex;
+    min-height: 52px;
+    justify-content: space-between;
+    align-items: center;
+    gap: 36px;
+    margin-top: 38px;
+    font-family: var(--sans);
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #ffffff;
+    background-color: var(--wine);
+    padding: 0 22px;
+    transition: 0.3s ease;
+}
+
+.primary-button:hover{
+    background-color: #6b2939;
+    transform: translateY(-1px);
+}
+
+.hero-caption{
+    position: absolute;
+    right: 32px;
+    bottom: 28px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 0;
+    padding: 10px 14px;
+    font-size: 12px;
+    font-family: var(--sans);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border: 1px solid rgba(247, 243, 237, 0.55);
+    background: rgba(38, 19, 22, 0.82);
+}
+
+.hero-caption span {
+    color: #f7d5cb;
+    font-size: 12px;
+}
+
+.qualities{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 100px;
+    background: var(--wine);
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.qualities i {
+    opacity: 0.4;
+    font-size: 8px;
+}
+
