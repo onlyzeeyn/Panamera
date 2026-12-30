@@ -11,6 +11,10 @@ a{
     text-decoration: none;
 }
 
+html{
+    scroll-behavior:smooth;
+}
+
 body{
     width: 100%;
 }
@@ -51,6 +55,7 @@ header{
     padding: 10px 50px;
     background-color: #ffffff;
     border-bottom: 1px solid rgba(128, 128, 128, 0.3);
+    z-index: 100;
 }
 
 .logo{
@@ -101,7 +106,7 @@ header{
     width: 100%;
     background-image: url(images/Hero-picture.png);
     background-size: cover;
-    padding: 100px 80px ;
+    padding: 100px 150px ;
     background-color: #3a2226;
     background-image:
         linear-gradient(90deg, rgba(38, 19, 22, 0.87), rgba(38, 19, 22, 0.72) 34%, rgba(38, 19, 22, 0.12) 65%, transparent),
@@ -115,7 +120,7 @@ header{
     max-width: 540px;
 }
 
-.eyebrow {
+.hero-content .eyebrow {
     display: flex;
     align-items: center;
     gap: 10px;
@@ -128,7 +133,7 @@ header{
     text-transform: uppercase;
 }
 
-.eyebrow::before{
+.hero-content .eyebrow::before{
     content: "";
     height: 2px;
     width: 30px;
@@ -139,6 +144,7 @@ header{
     font-family: var(--serif);
     margin: 24px 0 0;
     font-size: 100px;
+    font-weight: 400;
 }
 
 .hero-title em{
@@ -216,3 +222,64 @@ header{
     font-size: 8px;
 }
 
+/* Collections */
+
+.collections{
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 80px;
+}
+
+.collection-card{
+    width: 600px;
+    background: #efe6d9;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+}
+
+.djebas{
+    background: #efdfdc;
+}
+
+.collection-photo{
+    height: 440px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.collection-photo img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+}
+
+.collection-content{
+    text-align: center;
+    padding: 40px 10px;
+    font-family: var(--sans);
+}
+
+.collection-content .eyebrow{
+    color: var(--ink);
+    font-weight: 500;
+}
+
+.collection-title{
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 50px;
+    margin-top: 10px;
+}
+
+.collection-description{
+    margin-top: 20px;
+    font-size: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
