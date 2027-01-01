@@ -375,3 +375,65 @@ header{
 .more-informations:hover::after{
     width: 100%;
 }
+
+/* Footer */
+
+footer{
+    background-color: var(--ink);
+    display: flex;
+    flex-direction: column;
+    padding: 20px 10%;
+}
+
+.footer-top{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    padding-bottom: 50px;
+    border-bottom: 1px solid #ffffff99;
+}
+
+.footer-brand .footer-logo{
+    color: var(--sand);
+    font-family: var(--serif);
+    font-size: 30px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.footer-brand p{
+    max-width: 400px;
+    margin-top: 20px;
+    color: #ffffff99;
+}
+
+.footer-top nav,.footer-top .social-links{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-family: var(--sans);
+}
+
+.footer-top nav h3,.footer-top .social-links h3{
+    color: var(--sand);
+    font-size: 15px;
+}
+
+.footer-top nav a,.footer-top .social-links a{
+    color: #ffffff99;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+.footer-top nav a:hover,.footer-top .social-links a:hover{
+    color: #ffffff;
+}
+
+.footer-bottom p{
+    color: #ffffff99;
+    font-family: var(--sans);
+    padding: 18px 0 10px;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
