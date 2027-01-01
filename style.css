@@ -102,7 +102,7 @@ header{
 /* Hero */
 
 .hero{
-    height: calc(100vh - 145px);
+    height: calc(100vh - 89px);
     width: 100%;
     background-image: url(images/Hero-picture.png);
     background-size: cover;
@@ -231,10 +231,11 @@ header{
     justify-content:center;
     align-items: center;
     gap: 80px;
+    padding-top: 30px;
 }
 
 .collection-card{
-    width: 600px;
+    width: 450px;
     background: #efe6d9;
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
     overflow: hidden;
@@ -245,7 +246,7 @@ header{
 }
 
 .collection-photo{
-    height: 440px;
+    height: 340px;
     width: 100%;
     overflow: hidden;
 }
@@ -260,26 +261,117 @@ header{
 
 .collection-content{
     text-align: center;
-    padding: 40px 10px;
+    padding: 30px 10px;
     font-family: var(--sans);
 }
 
 .collection-content .eyebrow{
     color: var(--ink);
+    font-size: 14px;
     font-weight: 500;
 }
 
 .collection-title{
     font-family: var(--serif);
     font-weight: 400;
-    font-size: 50px;
+    font-size: 40px;
     margin-top: 10px;
 }
 
 .collection-description{
     margin-top: 20px;
-    font-size: 15px;
+    font-size: 12px;
     display: flex;
     flex-direction: column;
     gap: 5px;
+}
+
+/* WHY */
+
+.why{
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #e8ddd4;
+}
+
+.why-intro{
+    width: 60%;
+    padding: 0 5% 20px;
+    font-family: var(--sans);
+    border-bottom: 1px solid var(--wine);
+}
+
+.why-intro .eyebrow{
+    color: var(--ink);
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.why-intro .why-title{
+    font-family: var(--serif);
+    font-size: 54px;
+    letter-spacing: 5px;
+    margin: 5px 0px;
+}
+
+.why-intro .why-tagline{
+    color: var(--wine);
+    font-size: 18px;
+}
+
+.why-grid{
+    width: 60%;
+    margin-top: 40px;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.why-grid li{
+    border-bottom: 1px solid var(--wine);
+    padding: 20px 10px;
+}
+
+.why-grid li h3{
+    font-family: var(--serif);
+    font-size: 30px;
+    font-weight: 600;
+    color: var(--ink);
+}
+
+.why-grid li p{
+    margin-top: 10px;
+    font-family: var(--sans);
+    color: black;
+}
+
+.more-informations{
+    align-self: flex-start;
+    margin: 0 20%;
+    padding-bottom: 2px;
+    margin-top: 20px;
+    color: black;
+    font-family: var(--sans);
+    font-weight: 500;
+    position: relative;
+}
+
+.more-informations::after{
+    position: absolute;
+    content: '';
+    bottom: 0;
+    left: 0;
+    height: 1px;
+    width: 0;
+    background-color: black;
+    transition: 0.3s ease;
+}
+
+.more-informations:hover::after{
+    width: 100%;
 }
