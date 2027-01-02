@@ -437,3 +437,217 @@ footer{
     font-size: 12px;
     letter-spacing: 1px;
 }
+
+/* Responsive */
+
+/* Petits ordinateurs */
+@media (max-width: 1200px) {
+    .navbar {
+        width: auto;
+        gap: 32px;
+    }
+    .hero {
+        padding: 80px 60px;
+    }
+    .hero-title {
+        font-size: 80px;
+    }
+    .qualities {
+        padding: 20px 40px;
+    }
+    .collections {
+        gap: 40px;
+        padding: 60px 40px;
+        min-height: 0;
+    }
+    .collection-card {
+        flex: 1;
+        max-width: 450px;
+    }
+    .why {
+        padding: 60px 0;
+        min-height: 0;
+    }
+    .why-intro,
+    .why-grid {
+        width: 80%;
+    }
+    .more-informations {
+        margin-left: 10%;
+        margin-right: 10%;
+    }
+    footer {
+        padding: 20px 5%;
+    }
+}
+
+/* Hauteur du hero : ne jamais couper le texte sur un écran bas */
+@media (min-width: 901px) {
+    .hero {
+        height: auto;
+        min-height: calc(100vh - 89px);
+        min-height: calc(100svh - 89px);
+    }
+}
+
+/* Tablettes */
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+        gap: 2px;
+        padding: 10px 20px 4px;
+    }
+    .navbar {
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0 24px;
+    }
+    section{
+        scroll-margin-top: 80px;
+    }
+
+    .hero {
+        height: auto;
+        min-height: 640px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        padding: 260px 40px 48px;
+        background-image: linear-gradient(
+                0deg,
+                rgba(38, 19, 22, 0.94),
+                rgba(38, 19, 22, 0.75) 45%,
+                rgba(38, 19, 22, 0) 75%
+            ),
+            url("images/Hero-picture.png");
+        background-position: 69% top;
+    }
+    .hero-title {
+        font-size: 64px;
+        line-height: 1.05;
+    }
+    .hero-text {
+        max-width: 460px;
+        line-height: 1.5;
+    }
+    .hero-caption {
+        display: none;
+    }
+
+    .qualities {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+        padding: 20px;
+        text-align: center;
+    }
+    .qualities i {
+        display: none;
+    }
+
+    .collections {
+        flex-direction: column;
+        padding: 48px 24px;
+    }
+    .collection-card {
+        flex: none;
+        width: 100%;
+        max-width: 520px;
+    }
+    .collection-photo {
+        height: auto;
+        aspect-ratio: 4 / 3;
+    }
+    .collection-description {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .why-intro,
+    .why-grid {
+        width: 100%;
+        max-width: 640px;
+    }
+    .why {
+        padding: 48px 24px;
+    }
+    .why-intro {
+        padding: 0 0 20px;
+    }
+    .more-informations {
+        margin: 24px 0 0;
+        align-self: center;
+    }
+
+    .footer-top {
+        flex-wrap: wrap;
+        gap: 32px;
+        padding: 20px 0 32px;
+    }
+    .footer-brand {
+        width: 100%;
+        font-family: var(--sans);
+    }
+    .footer-top nav a,
+    .footer-top .social-links a {
+        padding: 4px 0;
+        font-size: 14px;
+    }
+}
+
+/* Téléphones */
+@media (max-width: 600px) {
+    .announcement {
+        font-size: 10px;
+        letter-spacing: 1px;
+        line-height: 1.5;
+    }
+    .logo {
+        font-size: 26px;
+    }
+    .navbar {
+        gap: 0 18px;
+    }
+    .navbar a {
+        font-size: 11px;
+        letter-spacing: 0.05em;
+    }
+
+    .hero {
+        min-height: 600px;
+        padding: 240px 24px 32px;
+    }
+    .hero-content .eyebrow {
+        font-size: 12px;
+    }
+    .hero-title {
+        font-size: clamp(42px, 14vw, 60px);
+    }
+    .primary-button {
+        width: 100%;
+        margin-top: 24px;
+        gap: 12px;
+        font-size: 15px;
+    }
+
+    .qualities {
+        font-size: 10px;
+    }
+    .why-intro .why-title {
+        font-size: 36px;
+        letter-spacing: 2px;
+        line-height: 1.15;
+    }
+    .why-grid {
+        grid-template-columns: 1fr;
+        gap: 4px;
+        margin-top: 16px;
+    }
+    .why-grid li h3 {
+        font-size: 26px;
+    }
+    footer {
+        padding: 20px 24px;
+    }
+}
